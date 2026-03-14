@@ -37,7 +37,7 @@
     "@angular-devkit/schematics": "~21.1.0",
     "@angular/build": "~21.1.0",
     "@angular/cli": "~21.1.0",
-    "@angular/compiler": "~21.1.0",
+    "@angular/compiler": "~21.2.4",
     "@angular/compiler-cli": "~21.1.0",
     "@angular/language-service": "~21.1.0",
     "@angular/platform-browser-dynamic": "^21.1.2",
